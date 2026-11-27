@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">✓</span><span>TaskMate</span></div>
+      <span class="tagline">Your day, organized.</span>
+    </header>
+
+    <section class="welcome">
+      <p class="eyebrow">STUDENT WORKSPACE</p>
+      <h1>Get things done.</h1>
+      <p class="subheading">A little progress each day adds up to big results.</p>
+    </section>
+
+    <section class="stats" aria-label="Task statistics">
+      <article class="stat-card"><span class="stat-label">Total tasks</span><strong id="totalCount">0</strong></article>
+      <article class="stat-card"><span class="stat-label">Pending</span><strong id="pendingCount">0</strong></article>
+      <article class="stat-card"><span class="stat-label">Completed</span><strong id="completedCount">0</strong></article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">PLAN YOUR DAY</p><h2>Add a task</h2></div>
+      </div>
+      <form id="taskForm">
+        <label for="taskTitle">Task title</label>
+        <input id="taskTitle" name="title" type="text" maxlength="100" placeholder="e.g. Complete HTML assignment" required>
+        <label for="taskDescription">Description <span class="optional">(optional)</span></label>
+        <textarea id="taskDescription" name="description" rows="2" maxlength="300" placeholder="Add a few details..."></textarea>
+        <button class="primary-btn" type="submit">＋ Add task</button>
+      </form>
+      <p id="formMessage" class="message" role="status"></p>
+    </section>
+
+    <section class="task-section">
+      <div class="task-heading">
+        <div><p class="eyebrow">YOUR TO-DO LIST</p><h2>My tasks</h2></div>
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="pending">Pending</button>
+          <button class="filter" data-filter="completed">Completed</button>
+        </div>
+      </div>
+      <div id="taskList" class="task-list">
+        <div class="loading">Loading your tasks...</div>
+      </div>
+    </section>
+    <footer>Made for focused days. <span>TaskMate</span></footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
