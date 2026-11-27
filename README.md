@@ -1,49 +1,22 @@
-Student Task Manager (TaskMate)
-A beginner-friendly full-stack project built with HTML, CSS, vanilla JavaScript, Node.js, Express and JSON file storage.
-
-Requirements
-Node.js (LTS version)
-A code editor such as Visual Studio Code
-A browser
-MongoDB is not required. Tasks are saved in data/tasks.json.
-
-Run the project on Windows
-Extract the ZIP file.
-
-Open the extracted Student-Task-Manager folder in VS Code.
-
-Open the VS Code terminal: Terminal > New Terminal.
-
-Install dependencies:
-
-npm install
-Start the server:
-
-npm run dev
-Or use npm start.
-
-Open this address in your browser:
-
-http://localhost:5000
-
-Keep the terminal open while using the website. Press Ctrl + C in the terminal to stop the server.
-
+Student Task Manager
+A simple full-stack web application that helps students organize and
+track their academic tasks.
 Features
-Add tasks with optional descriptions
-Edit task title and description
-Mark tasks complete or pending
-Delete tasks
-Filter all, pending and completed tasks
-Dashboard counts
-Data persists in data/tasks.json
-API endpoints
-Method	Endpoint	Purpose
-GET	/api/tasks	Get all tasks
-POST	/api/tasks	Add a task
-PUT	/api/tasks/:id	Edit a task
-PATCH	/api/tasks/:id/toggle	Toggle completion
-DELETE	/api/tasks/:id	Delete a task
-Project structure
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed or pending
+- Filter tasks by All, Pending, and Completed
+- View task counts
+- Save tasks locally in a JSON file
+Tech Stack
+- Frontend: HTML, CSS, JavaScript
+- Backend: Node.js, Express.js
+- Storage: JSON file (data/tasks.json)
+This version uses local JSON-file storage and does not require
+MongoDB.
+
+Project Structure
 Student-Task-Manager/
 ├── data/
 │   └── tasks.json
@@ -55,7 +28,40 @@ Student-Task-Manager/
 │   └── index.html
 ├── .gitignore
 ├── package.json
+├── package-lock.json
 ├── README.md
 └── server.js
-Beginner note
-The browser frontend calls the Express backend using fetch(). The backend reads and writes tasks to data/tasks.json. This is suitable for learning and local demos. For a production multi-user application, use a database and add authentication.
+Requirements
+- Node.js
+- npm
+Installation and Setup
+1. Clone the repository:
+   git clone https://github.com/pushpendra8668/studenttaskmanager.git
+2. Open the project folder:
+   cd studenttaskmanager/Student-Task-Manager
+   If your repository contains the project files directly in its root,
+   use cd studenttaskmanager instead.
+3. Install dependencies:
+   npm install
+4. Start the application:
+   npm run dev
+5. Open your browser at:
+   http://localhost:5000
+Keep the terminal running while using the application.
+API
+The application exposes its task API at:
+GET http://localhost:5000/api/tasks
+The API supports task-management operations used by the frontend.
+Student Details
+- Name: Pushpendra Maurya
+- Roll Number: 202410101150203
+- Course: B.Tech CS (DS + AI)
+- Section: 57--58
+GitHub Repository
+https://github.com/pushpendra8668/studenttaskmanager
+Future Enhancements
+- Deploy the application to a public hosting platform
+- Add user authentication
+- Add task priorities and due dates
+- Add search, reminders, and calendar views
+Made as a student full-stack web development project.
